@@ -9,10 +9,10 @@
    
 ~ 👨‍💻 I’m currently working as a Software Engineer Intern at [**Algorithms365**](https://www.algorithms365.com)
 
-~ 👨‍💻 I’m currently Looking for Job As a Fresher  
+~ 👨‍💻 I’m currently Looking for Job As a Fresher
 
 ~ 🌱 I’m currently learning System Design and Agentic AI 
-
+ 
 ~ 📫 Reach out to me at adarshamnadarsha8@gmail.com
 
 <h3 align="left">GitHub Status:</h3> 
