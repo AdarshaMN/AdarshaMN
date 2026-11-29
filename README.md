@@ -15,7 +15,7 @@
  
 ~ 📫 Reach out to me at adarshamnadarsha8@gmail.com
 
-<h3 align="left">GitHub Status:</h3> 
+<h3 align="left">GitHub Status:</h3>  
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=AdarshaMN&" alt="AdarshaMN"  /></p>
 
